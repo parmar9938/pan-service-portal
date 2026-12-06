@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NSDL PAN PORTAL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#eef3fc;color:#10265a}
+header{background:white;padding:17px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px #ccd4e5}
+header h2{margin:0;color:#0754c8}
+header small{color:#64748b}
+.container{padding:15px;max-width:1100px;margin:auto}
+.welcome{background:linear-gradient(110deg,#b8dcff,#fff);padding:25px;border-radius:15px;margin-bottom:15px}
+.welcome h1{color:#0754c8;margin:0 0 8px}
+.section{background:white;border-radius:15px;padding:15px;margin-bottom:15px;box-shadow:0 3px 12px #dce4f3}
+.section h2{font-size:19px;color:#0754c8;margin:0 0 15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{padding:17px 10px;border-radius:12px;border:1px solid #cbdafa;background:#eaf3ff;cursor:pointer;min-height:95px}
+.tile:nth-child(3n+2){background:#e2fff1}
+.tile:nth-child(3n){background:#f2eaff}
+.tile b{display:block;font-size:14px;margin-bottom:7px}
+.tile span{font-size:25px;display:block;margin-bottom:7px}
+.tile small{color:#52627c}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:#e9f3ff;padding:14px;border-radius:10px;text-align:center}
+.stat strong{font-size:20px;color:#087b45;display:block;margin-top:8px}
+button{border:0;background:#0754d1;color:white;padding:11px 18px;border-radius:8px;cursor:pointer}
+footer{text-align:center;padding:20px;background:#073b91;color:white}
+.notice{font-size:12px;color:#52627c;margin-top:15px}
+@media(max-width:600px){
+.grid{grid-template-columns:repeat(2,1fr)}
+.stats{grid-template-columns:1fr}
+.welcome h1{font-size:23px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div>
+<h2>NSDL PAN PORTAL</h2>
+<small>Fast • Secure • Reliable</small>
+</div>
+<button onclick="alert('Demo wallet')">My Wallet</button>
+</header>
+
+<div class="container">
+
+<div class="welcome">
+<h1>Welcome to NSDL PAN PORTAL</h1>
+<p>Your PAN Service Dashboard</p>
+<button onclick="alert('Demo application only')">New Application →</button>
+</div>
+
+<div class="section">
+<h2>▦ SERVICES</h2>
+<div class="grid">
+<div class="tile" onclick="demo('NSDL e-KYC PAN')"><span>🪪</span><b>NSDL e-KYC PAN</b><small>New / Correction</small></div>
+<div class="tile" onclick="demo('NSDL e-Sign PAN')"><span>✍️</span><b>NSDL e-Sign PAN</b><small>Photo & Sign</small></div>
+<div class="tile" onclick="demo('UTI PAN')"><span>🏦</span><b>UTI PAN</b><small>Service Access</small></div>
+<div class="tile" onclick="demo('Smart NSDL PAN')"><span>💳</span><b>Smart NSDL PAN</b><small>Application</small></div>
+<div class="tile" onclick="demo('Offline PAN')"><span>📄</span><b>Offline PAN</b><small>Application</small></div>
+<div class="tile" onclick="demo('Find PAN')"><span>🔎</span><b>Find PAN</b><small>Search Service</small></div>
+<div class="tile" onclick="demo('PAN Details Check')"><span>📋</span><b>PAN Details Check</b><small>Name / DOB</small></div>
+<div class="tile" onclick="demo('Add Money')"><span>💰</span><b>Add Money</b><small>Wallet Demo</small></div>
+</div>
+</div>
+
+<div class="section">
+<h2>▥ REPORTS</h2>
+<div class="grid">
+<div class="tile" onclick="demo('My Profits')"><span>📈</span><b>My Profits</b><small>Commission Report</small></div>
+<div class="tile" onclick="demo('Offline PAN History')"><span>📑</span><b>Offline PAN History</b><small>Application Records</small></div>
+<div class="tile" onclick="demo('NSDL History')"><span>📁</span><b>NSDL History</b><small>Application Records</small></div>
+<div class="tile" onclick="demo('UTI History')"><span>📚</span><b>UTI History</b><small>Application Records</small></div>
+<div class="tile" onclick="demo('Objection History')"><span>⚠️</span><b>Objection History</b><small>Pending Records</small></div>
+<div class="tile" onclick="demo('Complaints')"><span>🎧</span><b>Complaints</b><small>Support</small></div>
+</div>
+</div>
+
+<div class="section">
+<h2>⚙ TOOLS & SUPPORT</h2>
+<div class="grid">
+<div class="tile" onclick="demo('PAN Tools')"><span>🛠️</span><b>PAN Tools</b><small>Photo / Track</small></div>
+<div class="tile" onclick="demo('Training')"><span>🎬</span><b>Training</b><small>Video Tutorials</small></div>
+<div class="tile" onclick="demo('Help Desk')"><span>💬</span><b>Raise Complaint</b><small>Support</small></div>
+</div>
+</div>
+
+<div class="section">
+<h2>MY DASHBOARD SUMMARY</h2>
+<div class="stats">
+<div class="stat">Total Applications<strong>0</strong></div>
+<div class="stat">Pending<strong>0</strong></div>
+<div class="stat">Wallet Balance<strong>₹0</strong></div>
+</div>
+</div>
+
+<p class="notice">Independent demonstration website. Not affiliated with or endorsed by Protean/NSDL, UTIITSL or the Government of India. Real PAN services require appropriate authorization.</p>
+
+</div>
+
+<footer>© 2026 NSDL PAN PORTAL - Demo Website</footer>
+
+<script>
+function demo(name){
+alert(name + " - Demo feature. Real service is not connected yet.");
+}
+</script>
+</body>
+  </html>
+  
