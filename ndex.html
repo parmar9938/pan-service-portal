@@ -1,2 +1,48 @@
 # pan-service-portal
 NSDL Pan Portal Service 
+<div class="section">
+<h2>👥 ID REGISTRATION PLANS</h2>
+<p>Choose Your ID Plan - Lifetime Validity</p>
+
+<div class="grid">
+
+<div class="tile">
+<span>👤</span>
+<b>Retailer ID</b>
+<h2>₹99</h2>
+<small>Lifetime Validity</small><br><br>
+<button onclick="registerPlan('Retailer',99)">
+Register Now
+</button>
+</div>
+
+<div class="tile">
+<span>⭐</span>
+<b>Distributor ID</b>
+<h2>₹199</h2>
+<small>Lifetime Validity</small><br><br>
+<button onclick="registerPlan('Distributor',199)">
+Register Now
+</button>
+</div>
+
+<div class="tile">
+<span>💎</span>
+<b>Super Distributor ID</b>
+<h2>₹299</h2>
+<small>Lifetime Validity</small><br><br>
+<button onclick="registerPlan('Super Distributor',299)">
+Register Now
+</button>
+</div>
+
+</div>
+</div>
+function registerPlan(name, price) {
+  alert(
+    name + " ID Registration\n" +
+    "Charge: ₹" + price + "\n" +
+    "Lifetime Validity\n\n" +
+    "Demo: Payment gateway abhi connect nahi hai."
+  );
+}
